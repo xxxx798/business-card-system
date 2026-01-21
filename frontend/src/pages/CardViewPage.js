@@ -18,6 +18,7 @@ const CardViewPage = () => {
 
   useEffect(() => {
     fetchCardData();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id, referrerId]);
 
   const fetchCardData = async () => {

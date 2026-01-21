@@ -6,7 +6,6 @@ import './CreateCardPage.css';
 
 const CreateCardPage = () => {
   const navigate = useNavigate();
-  const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
   const [currentUser, setCurrentUser] = useState(null);
