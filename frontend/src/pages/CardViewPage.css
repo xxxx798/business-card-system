@@ -1,0 +1,276 @@
+.card-view-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.view-header {
+  background: white;
+  padding: 12px 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.back-link {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.loading-container,
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 16px;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f0f0f0;
+  border-top-color: #1890ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.card-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 24px;
+}
+
+/* 名片展示区域 */
+.card-display-section {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 信息面板 */
+.info-panel {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.tab-header {
+  display: flex;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 14px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.tab-btn.active {
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #1890ff;
+}
+
+.tab-content {
+  padding: 20px;
+}
+
+/* 锁定信息 */
+.locked-info {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.lock-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.locked-info p {
+  color: #999;
+  margin-bottom: 20px;
+}
+
+/* 完整信息 */
+.full-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-item {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.info-label {
+  display: block;
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+.info-value {
+  font-size: 15px;
+  color: #333;
+}
+
+.info-value.phone {
+  color: #1890ff;
+  text-decoration: none;
+}
+
+.info-value.locked {
+  color: #ccc;
+}
+
+.info-bio {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin-top: 4px;
+}
+
+.btn-block {
+  width: 100%;
+  margin-top: 16px;
+}
+
+/* 分享标签页 */
+.share-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.share-intro {
+  text-align: center;
+}
+
+.share-intro h3 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.share-intro p {
+  font-size: 14px;
+  color: #666;
+}
+
+.share-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.share-result {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.share-link {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.share-link input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  font-size: 12px;
+  background: white;
+}
+
+.copy-btn {
+  padding: 10px 16px;
+  background: #1890ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.share-qr {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.share-qr img {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+}
+
+.share-qr p {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #999;
+}
+
+.share-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding-top: 16px;
+  border-top: 1px solid #e8e8e8;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1890ff;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #999;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .card-main {
+    grid-template-columns: 1fr;
+  }
+  
+  .info-panel {
+    order: -1;
+  }
+}
